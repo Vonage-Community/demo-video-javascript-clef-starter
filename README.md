@@ -2,6 +2,8 @@
 
 This application is intended to showcase to developers a possible use case of [Vonage Video API](https://developer.vonage.com/en/video/overview?source=video) and [Cloudflare](https://cloudflare.com/) to create a vehicle accident reporting application that will analyze the images with AI to determine the severity of the damage and if necessary connect to a live video call with a Human insurance agent.
 
+Read more in the [blog post](https://developer.vonage.com/en/blog/automated-insurance-claims-javascript-clef-video-api).
+
 ## Features
 
 - The Vonage Video API [Signaling](https://developer.vonage.com/en/video/guides/signaling?source=video) is used to send notifications to the Insurance Agent's dashboard.
